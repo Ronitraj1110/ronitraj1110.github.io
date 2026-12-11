@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronit Raj | Java and MERN Stack Developer</title>
+<meta name="description" content="Portfolio of Ronit Raj, B.Tech IT student. Projects in MERN stack and LangChain.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f6;--ink:#14213d;--muted:#4a5670;--line:#c9d1e0;--accent:#1d4ed8;--hi:#ffc233;--panel:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1526;--ink:#e8edf8;--muted:#a3afc7;--line:#26324d;--accent:#8fb0ff;--hi:#ffc233;--panel:#151f36}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header.top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+header.top strong{font-family:"Bricolage Grotesque",sans-serif;font-weight:800}
+nav a{margin-left:20px;color:var(--ink);text-decoration:none;font-size:15px}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--hi);text-decoration-thickness:3px;text-underline-offset:5px}
+.hero{padding:88px 0 72px}
+h1{font:800 clamp(48px,10vw,112px)/.95 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;margin:0 0 28px}
+h1 span{display:block;background:linear-gradient(transparent 62%,var(--hi) 62% 92%,transparent 92%);width:fit-content}
+.lead{max-width:34em;font-size:20px;color:var(--muted);margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:500;border-radius:4px}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--hi);color:#14213d;border-color:var(--hi)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:700 32px/1.1 "Bricolage Grotesque",sans-serif;margin:0 0 28px;letter-spacing:-.01em}
+h3{font:700 24px/1.2 "Bricolage Grotesque",sans-serif;margin:0}
+.proj{display:grid;grid-template-columns:1fr 2fr;gap:28px;padding:28px 0;border-top:1px dashed var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.meta{color:var(--muted);font-size:15px}
+.proj ul{margin:12px 0 16px;padding-left:20px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0!important;margin:0 0 16px!important}
+.tags li{background:var(--panel);border:1px solid var(--line);padding:2px 10px;border-radius:99px;font-size:14px}
+dl{margin:0;display:grid;grid-template-columns:200px 1fr;gap:14px 24px}
+dt{font-weight:500}
+dd{margin:0;color:var(--muted)}
+.row{display:grid;grid-template-columns:200px 1fr;gap:6px 24px;margin-bottom:28px}
+.row p{margin:0 0 8px}
+.cert{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--hi);padding:20px 24px;border-radius:4px;margin-bottom:20px}
+.cert p{margin:6px 0 0;color:var(--muted)}
+footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+@media (max-width:700px){.proj,dl,.row{grid-template-columns:1fr}nav a{margin-left:12px}.hero{padding-top:56px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<strong>Ronit Raj</strong>
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<div class="wrap">
+<section class="hero" style="border-top:0">
+<h1>Ronit<span>Raj</span></h1>
+<p class="lead">B.Tech Information Technology student building full-stack MERN apps and AI chatbots. Open to internships and entry-level software roles.</p>
+<div class="btns">
+<a class="btn fill" href="#projects">See my projects</a>
+<a class="btn" href="https://github.com/Ronitraj1110">GitHub profile</a>
+<!-- TODO: put your resume PDF in the repo as ronit_resume.pdf -->
+<a class="btn" href="ronit_resume.pdf">Download resume</a>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<article class="proj">
+<div><h3>DevTinder</h3><p class="meta">Jan 2026<br>Full-stack web app</p></div>
+<div>
+<ul class="tags"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>Socket.io</li><li>JWT</li></ul>
+<p>A developer networking platform built with the MERN stack, where users create profiles, discover other developers and build professional connections.</p>
+<ul>
+<li>Swipe-based matching to connect with developers.</li>
+<li>JWT authentication and protected REST APIs for secure user and connection data.</li>
+<li>Real-time messaging with Socket.io, with profiles, connections and chats stored in MongoDB.</li>
+</ul>
+<!-- TODO: replace with your repo link -->
+<a href="https://github.com/Ronitraj1110/DevTinder">View code on GitHub</a>
+</div>
+</article>
+
+<article class="proj">
+<div><h3>LangChain Chatbot</h3><p class="meta">2025<br>Generative AI app</p></div>
+<div>
+<ul class="tags"><li>Python</li><li>LangChain</li><li>OpenAI API</li><li>Hugging Face</li><li>Streamlit</li></ul>
+<p>An AI chatbot that lets users talk to a language model through natural language queries.</p>
+<ul>
+<li>Conversation logic built with LangChain and the OpenAI API.</li>
+<li>Hugging Face Hub integration for model interaction.</li>
+<li>Streamlit interface that sends queries and shows AI responses in real time.</li>
+</ul>
+<!-- TODO: replace with your repo link -->
+<a href="https://github.com/Ronitraj1110/LangChain-Chatbot">View code on GitHub</a>
+</div>
+</article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>Java, C, JavaScript, SQL</dd>
+<dt>Web</dt><dd>HTML, CSS, Node.js, React, MongoDB, REST APIs, JWT</dd>
+<dt>Generative AI</dt><dd>LLMs, Prompt Engineering, RAG, AI Agents, Fine-tuning</dd>
+<dt>Fundamentals</dt><dd>Data Structures and Algorithms, OS, Computer Networks, DBMS, OOP, Cloud Computing</dd>
+<dt>Tools</dt><dd>Git, GitHub</dd>
+</dl>
+</section>
+
+<section id="experience">
+<h2>Experience and education</h2>
+<div class="row">
+<div class="meta">Jun 2025 – Jul 2025</div>
+<div><h3>Java Programming Intern</h3>
+<p class="meta">Ramraj Technology Solutions Pvt. Ltd., Bhopal</p>
+<p>Wrote Java programs covering OOP, exception handling, collections and file I/O, and built mini-projects with clean, modular code.</p></div>
+</div>
+<div class="row">
+<div class="meta">Aug 2023 – Jul 2027</div>
+<div><h3>B.Tech, Information Technology</h3>
+<p class="meta">Technocrats Institute of Technology, Bhopal</p>
+<p>CGPA: 8.01 / 10.0</p></div>
+</div>
+<div class="row">
+<div class="meta">2023</div>
+<div><h3>Class XII</h3>
+<p class="meta">Pitts Modern School</p>
+<p>78.2%</p></div>
+</div>
+<div class="row">
+<div class="meta">2021</div>
+<div><h3>Class X</h3>
+<p class="meta">Pitts Modern School</p>
+<p>76%</p></div>
+</div>
+</section>
+
+<section id="certifications">
+<h2>Certifications and achievements</h2>
+<ul>
+<li>NPTEL Programming in Java, certified (2025).</li>
+<li>IBM Artificial Intelligence Fundamentals, certified (2025).</li>
+<li>Solved 200+ coding problems on CodeChef.</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>The quickest way to reach me is email.</p>
+<div class="btns">
+<a class="btn fill" href="mailto:ronitraj9334@gmail.com">ronitraj9334@gmail.com</a>
+<!-- TODO: replace with your LinkedIn URL -->
+<a class="btn" href="https://www.linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
+<a class="btn" href="https://github.com/Ronitraj1110">GitHub</a>
+</div>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap">© 2026 Ronit Raj. Bhopal, India.</div></footer>
+</body>
+</html>
